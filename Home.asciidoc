@@ -33,5 +33,9 @@ Subcarrier spacing (KHz)       15	30	60	120	240
 Symbol duration (µs)           66.7	33.3	16.7	8.33	4.17
 
 
+so, in 5G each 14 Symbols group forms a slot. this Slot will have different durations depending on the SCS.
+
+![image](https://github.com/user-attachments/assets/1216e884-8cad-4ad4-ac8a-69f69492cc8e)
+
 
 
