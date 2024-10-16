@@ -20,8 +20,9 @@ Some of the main features include:
 2. OFDMA
 3. Numerology
 
-The rectangular function with a duration of T, produces a Fourier transfom  = T*sinc(fT), this makes that the first crossing zero would be with f=1/T, tha means that the next carrier can have its maximum at SCS=1/T
-![image](https://github.com/user-attachments/assets/f3d7d193-0bb9-4c0e-8497-2a1530dfe741)
+The rectangular function with a duration of T, produces a Fourier transfom  = T*sinc(fT), this makes that the first crossing zero would be with f=1/T, that means that the next carrier can have its maximum at SCS=1/T
+
+image::https://github.com/user-attachments/assets/6477f20b-83cc-4ecc-b041-61ddc5cdcf8a[Fourier]
 
 see https://www.nrexplained.com/basics/ofdm
 
