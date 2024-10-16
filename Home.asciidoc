@@ -36,7 +36,7 @@ Symbol duration (µs)           66.7	33.3	16.7	8.33	4.17
 so, in 5G each 14 Symbols group forms a slot. this Slot will have different durations depending on the SCS.
 
 
-image:https://github.com/user-attachments/assets/b1e249b1-6fc5-400e-acb0-3649c2696fb1:[Fourier]
+image::https://github.com/user-attachments/assets/b1e249b1-6fc5-400e-acb0-3649c2696fb1[Timing]
 
 
 
