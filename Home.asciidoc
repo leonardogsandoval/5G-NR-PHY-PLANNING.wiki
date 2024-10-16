@@ -28,9 +28,9 @@ see https://www.nrexplained.com/basics/ofdm
 
 taking this into account, the symbol duration depends on the SCS
 
-Subcarrier spacing (KHz)	15	30	60	120	240
+Subcarrier spacing (KHz)       15	30	60	120	240
 
-Symbol duration (µs)	       66.7	33.3	16.7	8.33	4.17
+Symbol duration (µs)           66.7	33.3	16.7	8.33	4.17
 
 
 
