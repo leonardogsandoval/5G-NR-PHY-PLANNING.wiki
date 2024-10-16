@@ -38,6 +38,5 @@ so, in 5G each 14 Symbols group forms a slot. this Slot will have different dura
 
 image::https://github.com/user-attachments/assets/b1e249b1-6fc5-400e-acb0-3649c2696fb1[Timing]
 
-
-
+The slots form a 1ms SubFrame, and 10 SubFrames form a 1ms Frame
 
