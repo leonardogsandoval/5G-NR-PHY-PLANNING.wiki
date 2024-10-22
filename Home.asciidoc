@@ -56,4 +56,6 @@ CP duration (µs)               4.69     2.34	1.17
 With High frequencies the size of the cell needs to be smaller as the CP is short and could be sensitive to InterSymbol Interference by path delay.
 
 
+image::https://github.com/user-attachments/assets/c8b6cf78-2f39-4da3-a288-2c129d0cbe76[Cell Size]
+
 
