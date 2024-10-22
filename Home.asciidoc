@@ -21,6 +21,7 @@ Some of the main features include:
 * Sub-GHz Bands, below 1 GHz
 The sub 1 GHz band provide large coverage due to the high penetration through obstacles like buildings and walls. They are ideal to give coverage in wide areas, both in suburban and rural locations.
 * Mid Bands , between 1 to 6 GHz
+This range of frequencies serves a balance between coverage and capacity, the data rates are better than
 
 2. OFDMA
 3. Numerology
