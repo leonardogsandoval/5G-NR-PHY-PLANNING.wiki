@@ -17,6 +17,11 @@ Some of the main features include:
 
 
 1. Bands
+ 5G operate across a wide range of band to meet diverse performance requirements and use cases.
+* SUB-GHz Bands
+
+* 
+
 2. OFDMA
 3. Numerology
 
@@ -60,3 +65,12 @@ image::https://github.com/user-attachments/assets/c8b6cf78-2f39-4da3-a288-2c129d
 
 4. 
 5. TDD and FDD Modes
+5G can use either FDD or TDD mode to transmit information between the UE and the gNB. In FDD two frequencies are used, one for Uplink and one for Downlink and in TDD, the band is shared between UL and DL, but they occur at different times. that means the same frequency is used.
+
+In FDD, simultaneous two way communications is possible and in TDD the time is divided into alternating time slots or frames, and some of them are used by the base station for DL and the other for UL from the UE.
+
+The TDD has the following advantages, the better use of the available spectrum, the ratio for DL/UP can be adjusted dynamically, as only one freq is needed, the cost can be lower, high data rates can be handled better, and hardware for TDD is simpler.
+As disadvantages, TDD requires precise synchronization to avoid interference between Uplink and Downlink, latency could be higher than FDD as the system needs to switch between UL and DL. The switching could imply more complexity in the Design of the RF and scheduler module.
+
+TDD is preferred for higher frequencies as the cells are smaller and the Spectrum is more expensive where this type of cells are deployed, and as TDD handles better the high density at small cells.
+
