@@ -46,16 +46,17 @@ DOPPLER SHIFT: change if freq or phase when the UE is in motion, SCS can help to
 PHASE NOISE: random fluctuations in the phase of a signal, primarily caused by imperfections in the oscillators used in the system
 
 This is reduced by increasing the SCS. 
-The Symbol duration also affects the Ciclyc prefix, as a delayed path can overlap the CYCLIC Prefix with a small duration. The CP is a copy of the tail of a symbol
+The Symbol duration also affects the Ciclyc prefix, as a delayed path can overlap the CYCLIC Prefix with a small duration. The CP is a copy of the tail of a symbol, a replica of the time-domain signal to combat ISI and inter-carrier-interference ICI
 
 Subcarrier spacing (KHz)       15	30	60	120	240
 
 Symbol duration (µs)           66.7	33.3	16.7	8.33	4.17
 CP duration (µs)               4.69     2.34	1.17		
 
-With High frequencies the size of the cell needs to be smaller as the CP is short and could be sensitive to InterSymbol Interference by path delay.
-
+With High frequencies, the cell size needs to be smaller as the CP is short and could be sensitive to InterSymbol Interference by path delay and the SCs should be bigger to avoid phase noise. 
+With lower frequencies <10 Ghz, the SCs could be from 15 Khz up to 60 Khz, and depending on the coverage the SCS can be choosen, lower SCS will have higher CP duration and will be good for large cells. 
 
 image::https://github.com/user-attachments/assets/c8b6cf78-2f39-4da3-a288-2c129d0cbe76[Cell Size]
 
-
+4. 
+5. TDD and FDD Modes
